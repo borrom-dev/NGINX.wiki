@@ -11,6 +11,6 @@
 
  Check NGINX process
 
- -> sp aux | grep nginx
+ -> ps aux | grep nginx
 
 ```
